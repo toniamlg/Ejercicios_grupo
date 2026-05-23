@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de tareas</title>
+</head>
+<body>
+
+    <h1>Tareas pendientes</h1>
+
+    {% for tarea in tareas %}
+        {% if not tarea.completada %}
+            <p>{{ tarea.descripcion }}</p>
+        {% endif %}
+    {% else %}
+        <p>No hay pendientes</p>
+    {% endfor %}
